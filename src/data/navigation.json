@@ -1,0 +1,74 @@
+{
+  "mainNavigation": [
+    {
+      "id": "home",
+      "path": "/",
+      "icon": "home",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "about",
+      "path": "/about",
+      "icon": "user",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "platform",
+      "path": "/platform",
+      "icon": "briefcase",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "achievements",
+      "path": "/achievements",
+      "icon": "award",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "news",
+      "path": "/news",
+      "icon": "newspaper",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "events",
+      "path": "/events",
+      "icon": "calendar",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "services",
+      "path": "/services",
+      "icon": "helping_hand",
+      "visible": true,
+      "order": 7
+    },
+    {
+      "id": "gallery",
+      "path": "/gallery",
+      "icon": "image",
+      "visible": true,
+      "order": 8
+    },
+    {
+      "id": "media",
+      "path": "/media",
+      "icon": "media",
+      "visible": true,
+      "order": 9
+    },
+    {
+      "id": "contact",
+      "path": "/contact",
+      "icon": "envelope",
+      "visible": true,
+      "order": 10
+    }
+  ]
+}

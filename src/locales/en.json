@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "platform": "Political Platform",
+    "achievements": "Achievements",
+    "news": "News & Blog",
+    "events": "Events",
+    "services": "Services",
+    "gallery": "Gallery",
+    "media": "Media Center",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Welcome to Professor Golam Rasul's Official Website",
+    "subtitle": "Leading Jashore District | Serving Our Community",
+    "learnMore": "Learn More",
+    "fileQuery": "File a Query"
+  },
+  "footer": {
+    "about": "About Us",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "copyright": "© 2024 Professor Golam Rasul. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
+  },
+  "common": {
+    "readMore": "Read More",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "search": "Search",
+    "close": "Close",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "home": {
+    "stats": {
+      "yearsOfService": "Years in Service",
+      "projectsCompleted": "Projects Completed",
+      "communitiesServed": "Communities Served",
+      "supporters": "Supporters"
+    },
+    "featuredProjects": "Featured Projects",
+    "latestNews": "Latest News",
+    "upcomingEvents": "Upcoming Events"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "getInTouch": "Get In Touch",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send",
+    "officeAddress": "Office Address",
+    "operatingHours": "Operating Hours"
+  }
+}

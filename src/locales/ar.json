@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "الصفحة الرئيسية",
+    "about": "من نحن",
+    "platform": "المنصة السياسية",
+    "achievements": "الإنجازات",
+    "news": "الأخبار والمدونة",
+    "events": "الأحداث",
+    "services": "الخدمات",
+    "gallery": "المعرض",
+    "media": "مركز الإعلام",
+    "contact": "اتصل"
+  },
+  "hero": {
+    "title": "مرحبا بكم في الموقع الرسمي للبروفيسور غلام رسول",
+    "subtitle": "قيادة منطقة جاشور | خدمة مجتمعنا",
+    "learnMore": "اعرف المزيد",
+    "fileQuery": "تقديم استفسار"
+  },
+  "footer": {
+    "about": "من نحن",
+    "quickLinks": "روابط سريعة",
+    "services": "الخدمات",
+    "contact": "اتصل",
+    "followUs": "تابعنا",
+    "copyright": "© ٢٠٢٤ البروفيسور غلام رسول. جميع الحقوق محفوظة.",
+    "privacyPolicy": "سياسة الخصوصية",
+    "termsOfService": "شروط الخدمة"
+  },
+  "common": {
+    "readMore": "اقرأ المزيد",
+    "submit": "إرسال",
+    "loading": "جار التحميل...",
+    "search": "بحث",
+    "close": "إغلاق",
+    "menu": "القائمة",
+    "language": "اللغة"
+  },
+  "home": {
+    "stats": {
+      "yearsOfService": "سنوات الخدمة",
+      "projectsCompleted": "المشاريع المكتملة",
+      "communitiesServed": "المجتمعات المخدومة",
+      "supporters": "المؤيدون"
+    },
+    "featuredProjects": "المشاريع المميزة",
+    "latestNews": "آخر الأخبار",
+    "upcomingEvents": "الأحداث القادمة"
+  },
+  "contact": {
+    "title": "اتصل بنا",
+    "getInTouch": "تواصل معنا",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "subject": "الموضوع",
+    "message": "الرسالة",
+    "send": "إرسال",
+    "officeAddress": "عنوان المكتب",
+    "operatingHours": "ساعات العمل"
+  }
+}

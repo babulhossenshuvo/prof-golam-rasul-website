@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "হোম",
+    "about": "আমাদের সম্পর্কে",
+    "platform": "রাজনৈতিক দৃষ্টিভঙ্গি",
+    "achievements": "সাফল্য",
+    "news": "সংবাদ ও ব্লগ",
+    "events": "ইভেন্ট",
+    "services": "সেবা",
+    "gallery": "গ্যালারি",
+    "media": "মিডিয়া সেন্টার",
+    "contact": "যোগাযোগ"
+  },
+  "hero": {
+    "title": "প্রফেসর গোলাম রাসুলের অফিসিয়াল ওয়েবসাইটে স্বাগতম",
+    "subtitle": "যশোর জেলা নেতৃত্ব | আমাদের সম্প্রদায়ের সেবা",
+    "learnMore": "আরও জানুন",
+    "fileQuery": "একটি প্রশ্ন জমা দিন"
+  },
+  "footer": {
+    "about": "আমাদের সম্পর্কে",
+    "quickLinks": "দ্রুত লিঙ্ক",
+    "services": "সেবা",
+    "contact": "যোগাযোগ",
+    "followUs": "আমাদের অনুসরণ করুন",
+    "copyright": "© ২০২৪ প্রফেসর গোলাম রাসুল। সর্বাধিকার সংরক্ষিত।",
+    "privacyPolicy": "গোপনীয়তা নীতি",
+    "termsOfService": "সেবার শর্তাবলী"
+  },
+  "common": {
+    "readMore": "আরও পড়ুন",
+    "submit": "জমা দিন",
+    "loading": "লোড হচ্ছে...",
+    "search": "অনুসন্ধান",
+    "close": "বন্ধ করুন",
+    "menu": "মেনু",
+    "language": "ভাষা"
+  },
+  "home": {
+    "stats": {
+      "yearsOfService": "সেবার বছর",
+      "projectsCompleted": "সম্পন্ন প্রকল্প",
+      "communitiesServed": "সেবাপ্রাপ্ত সম্প্রদায়",
+      "supporters": "সমর্থক"
+    },
+    "featuredProjects": "বৈশিষ্ট্যযুক্ত প্রকল্প",
+    "latestNews": "সর্বশেষ সংবাদ",
+    "upcomingEvents": "আসন্ন ইভেন্ট"
+  },
+  "contact": {
+    "title": "যোগাযোগ করুন",
+    "getInTouch": "যোগাযোগ করুন",
+    "name": "নাম",
+    "email": "ইমেইল",
+    "phone": "ফোন",
+    "subject": "বিষয়",
+    "message": "বার্তা",
+    "send": "পাঠান",
+    "officeAddress": "অফিস ঠিকানা",
+    "operatingHours": "কর্ম ঘণ্টা"
+  }
+}

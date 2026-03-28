@@ -1,0 +1,7 @@
+/* Clean slate for local styles */
+#root {
+  /* Remove restrictive centering and padding that breaks political website layout */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}

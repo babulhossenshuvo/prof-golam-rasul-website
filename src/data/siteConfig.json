@@ -1,0 +1,59 @@
+{
+  "siteName": "Professor Golam Rasul | Official Political Website",
+  "siteDescription": "Official website of Professor Golam Rasul - Bangladesh Jamaat-e-Islami Jashore District Amir",
+  "siteUrl": "https://www.prof-golamrasul.com",
+  "siteKeywords": ["Golam Rasul", "Jamaat-e-Islami", "Jashore-4", "Bangladesh Politics"],
+  
+  "politician": {
+    "fullName": "Professor Golam Rasul",
+    "title": "Professor",
+    "positions": [
+      "Bangladesh Jamaat-e-Islami Jashore District Amir",
+      "Central Majlish-e-Shura Member",
+      "Candidate for Jashore-4"
+    ],
+    "constituency": "Jashore-4",
+    "partyAffiliation": "Jamaat-e-Islami Bangladesh",
+    "email": "contact@prof-golamrasul.com",
+    "phone": "+880-1234-567890",
+    "office": {
+      "name": "Office of Professor Golam Rasul",
+      "address": "Jashore, Bangladesh",
+      "phone": "+880-1234-567890",
+      "email": "office@prof-golamrasul.com",
+      "operatingHours": {
+        "weekday": "09:00 AM - 06:00 PM",
+        "weekend": "Closed"
+      },
+      "coordinates": {
+        "latitude": 23.1637,
+        "longitude": 89.2241
+      }
+    }
+  },
+
+  "socialMedia": {
+    "facebook": "https://www.facebook.com/prof.golamrasul",
+    "youtube": "https://www.youtube.com/@prof.golamrasul",
+    "twitter": "https://x.com/ProfGolamRasul",
+    "tiktok": "https://www.tiktok.com/@prof.golamrasul",
+    "instagram": "https://www.instagram.com/prof.golamrasul"
+  },
+
+  "theme": {
+    "primaryColor": "#1B5E20",
+    "secondaryColor": "#C41E3A",
+    "accentColor": "#FFC107",
+    "backgroundColor": "#FFFFFF",
+    "textColor": "#212121",
+    "lightGray": "#F5F5F5",
+    "darkGray": "#424242"
+  },
+
+  "features": {
+    "multiLanguageSupport": true,
+    "languages": ["bengali", "english", "arabic"],
+    "defaultLanguage": "bengali",
+    "rtlLanguages": ["arabic"]
+  }
+}
